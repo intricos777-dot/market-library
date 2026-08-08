@@ -70,7 +70,7 @@ def search(query, asset_class=None):
     conn.close()
     if not results:
         print("No results found.")
-        return
+        return results
     if RICH_AVAILABLE:
         table = Table(title=f"Results for: {query}", box=box.ROUNDED)
         table.add_column("Asset", style="cyan")
@@ -86,6 +86,7 @@ def search(query, asset_class=None):
             for k in ["asset_class","name","title","content"]:
                 print(f"  {k}: {r.get(k)}")
     print(f"\nTotal: {len(results)} results")
+    return results
 
 def stats():
     conn = init_db()
@@ -93,7 +94,7 @@ def stats():
     conn.close()
     if not s:
         print("No data yet. Run `marketlib.py collect` first.")
-        return
+        return s
     if RICH_AVAILABLE:
         table = Table(title="Library Statistics", box=box.ROUNDED)
         table.add_column("Asset Class", style="cyan")
@@ -104,6 +105,7 @@ def stats():
     else:
         for k, v in s.items():
             print(f"{k}: {v}")
+    return s
 
 def main():
     import argparse
