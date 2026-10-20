@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Public-market data collectors: BIS, Treasury/Fred, CoinGecko, SEC, IMF/official sources."""
 from __future__ import annotations
 import os

@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Compile raw market payloads into agent-ready snippets."""
 from __future__ import annotations
 from typing import Iterable

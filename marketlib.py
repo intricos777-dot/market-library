@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """
 Market Library CLI - Forex, Stocks, Bonds, Crypto research tool.
 Compiles public data into a local searchable library for AI agents.
