@@ -1,5 +1,5 @@
 [2026-08-08 03:19:30] self-debug start
-/home/livings/Projects/market-library/src/database.py:44: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+/home/sin/Projects/market-library/src/database.py:44: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = datetime.utcnow().isoformat() + "Z"
 [forex] collected 1 snippets from BIS Triennial Central Bank Survey 2025
 [stocks] collected 1 snippets from Fidelity 2025 Stock Market Report / S&P Dow Jones Indices
@@ -17,7 +17,7 @@
 │ forex       │       9 │
 │ stocks      │       9 │
 ╰─────────────┴─────────╯
-./home/livings/Projects/market-library/src/database.py:81: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+./home/sin/Projects/market-library/src/database.py:81: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   (query, asset_class, datetime.utcnow().isoformat()+"Z", result_count))
                                Results for: forex                               
 ╭───────┬───────────────────────┬──────────────────────┬───────────────────────╮
